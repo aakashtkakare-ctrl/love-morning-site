@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Morning Mera Baccha 💖</title>
+    <style>
+        /* Import a romantic font from Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400&display=swap');
+
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(45deg, #ff9a9e, #fecfef, #fecfef, #a18cd1, #fad0c4, #a8edea);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease-in-out infinite;
+            color: #333;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Main Heading */
+        .main-heading {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            font-weight: 700;
+            text-align: center;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #f093fb);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(255, 107, 107, 0.5);
+            animation: float 3s ease-in-out infinite;
+            margin-bottom: 2rem;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Love Message Section */
+        .message-section {
+            max-width: 600px;
+            width: 90%;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 2s ease-in-out;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Romantic GIF */
+        .romantic-gif {
+            max-width: 300px;
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            margin-bottom: 2rem;
+        }
+
+        /* Buttons */
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .button {
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            background: linear-gradient(45deg, #ff9a9e, #fecfef);
+            color: white;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .button:hover {
+            transform: scale(1.05);
+        }
+
+        .catch-text {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        /* Music Player */
+        .music-player {
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            background: linear-gradient(45deg, #a8edea, #fed6e3);
+            color: white;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .music-player:hover {
+            transform: scale(1.05);
+        }
+
+        /* Floating Hearts */
+        .heart {
+            position: absolute;
+            font-size: 2rem;
+            color: #ff6b6b;
+            animation: floatUp 5s linear infinite;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        @keyframes floatUp {
+            from { transform: translateY(100vh); opacity: 1; }
+            to { transform: translateY(-100px); opacity: 0; }
+        }
+
+        /* Emoji Pop */
+        .emoji-pop {
+            position: absolute;
+            font-size: 2rem;
+            animation: pop 1s ease-out forwards;
+            pointer-events: none;
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0); opacity: 1; }
+            50% { transform: scale(1.5); opacity: 0.8; }
+            100% { transform: scale(0); opacity: 0; }
+        }
+
+        /* Responsiveness */
+        @media (max-width: 768px) {
+            .main-heading {
+                font-size: 2rem;
+            }
+            .message-section {
+                padding: 1.5rem;
+                font-size: 1rem;
+            }
+            .romantic-gif {
+                max-width: 250px;
+            }
+            .button, .music-player {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1 class="main-heading">Good Morning Mera Baccha 💖</h1>
+
+    <div class="message-section">
+        <p>Good morning, my love. As the sun rises and paints the sky with hues of hope, I want you to know that you're the first thought in my heart every single day. Your smile lights up my world brighter than any sunrise, and your love wraps around me like the warmest blanket. Remember, no matter what challenges come our way, I'm here for you, holding your hand through every moment. You're my everything, my dream come true, and I cherish every second with you. Have a beautiful day, filled with joy, laughter, and all the love you deserve. I love you endlessly. 💕</p>
+    </div>
+
+    <img src="https://media.tenor.com/3o7TKz9bX9v8z8z8z8/giphy.gif" alt="Romantic Couple" class="romantic-gif">
+
+    <div class="catch-text">Catch the button to get a kiss 😘</div>
+    <div class="buttons">
+        <button class="button" id="hug-button">💞 Morning Hug</button>
+        <button class="button" id="kiss-button">💋 Morning Kiss</button>
+    </div>
+
+    <button class="music-player" id="play-music">Play Love Song 🎶</button>
+
+    <!-- Audio element for music (placeholder MP3 - replace with actual Atif Aslam song file) -->
+    <audio id="love-song" src="atif-song.mp3" preload="none"></audio>
+
+    <script>
+        // Floating Hearts Animation
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.textContent = '💖';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            heart.style.fontSize = (Math.random() * 1.5 + 1) + 'rem';
+            heart.style.opacity = Math.random() * 0.5 + 0.5;
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        setInterval(createHeart, 1000);
+
+        // Movable Buttons (Teasing)
+        function moveButton(button) {
+            const maxX = window.innerWidth - button.offsetWidth;
+            const maxY = window.innerHeight - button.offsetHeight;
+            const newX = Math.random() * maxX;
+            const newY = Math.random() * maxY;
+            button.style.position = 'absolute';
+            button.style.left = newX + 'px';
+            button.style.top = newY + 'px';
+        }
+
+        document.getElementById('hug-button').addEventListener('mouseenter', function() {
+            moveButton(this);
+        });
+
+        document.getElementById('kiss-button').addEventListener('mouseenter', function() {
+            moveButton(this);
+        });
+
+        // On successful click (after catching)
+        function onButtonClick(event, emoji) {
+            alert('Yay! You caught it! 😘');
+            // Emoji burst
+            for (let i = 0; i < 10; i++) {
+                const pop = document.createElement('div');
+                pop.className = 'emoji-pop';
+                pop.textContent = emoji;
+                pop.style.left = event.clientX + 'px';
+                pop.style.top = event.clientY + 'px';
+                document.body.appendChild(pop);
+                setTimeout(() => pop.remove(), 1000);
+            }
+        }
+
+        document.getElementById('hug-button').addEventListener('click', function(event) {
+            onButtonClick(event, '🤗');
+        });
+
+        document.getElementById('kiss-button').addEventListener('click', function(event) {
+            onButtonClick(event, '💋');
+        });
+
+        // Music Player
+        document.getElementById('play-music').addEventListener('click', function() {
+            const audio = document.getElementById('love-song');
+            audio.volume = 0;
+            audio.play();
+            // Fade in volume
+            let vol = 0;
+            const fadeIn = setInterval(() => {
+                if (vol < 0.5) {
+                    vol += 0.05;
+                    audio.volume = vol;
+                } else {
+                    clearInterval(fadeIn);
+                }
+            }, 100);
+        });
+    </script>
+</body>
+</html>
